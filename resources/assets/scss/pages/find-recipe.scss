@@ -1,0 +1,128 @@
+@use '../__config' as config;
+
+
+.find-hero {
+    position: relative;
+    height: 450px;
+
+}
+
+
+.generation-section {
+    margin-bottom: 60px;
+
+    .ingredient-form {
+        background-color: config.$dark-color-op03;
+        backdrop-filter: blur(50px);
+        padding: 40px 20px;
+        height: 250px;
+        border-radius: 15px;
+        box-shadow: 0 8px 10px config.$dark-color;
+
+        label {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        input[type='text'] {
+            background-color: inherit;
+            border: 1px solid config.$text-bright-color;
+            border-radius: 10px;
+            padding: 5px 8px;
+            width: 70%;
+
+            &:focus {
+                outline: 1px solid config.$text-bright-color;
+            }
+
+            &::placeholder {
+                color: config.$text-bright-color;
+                opacity: 1;
+            }
+
+        }
+
+        .add-btn {
+            background-color: inherit;
+
+            &:hover {
+                color: config.$text-bright-color;
+                border-color: config.$text-bright-color;
+
+            }
+        }
+    }
+
+    .added-ingredients {
+        border: 1px solid config.$dark-color;
+        border-radius: 15px;
+        padding: 15px 25px;
+        position: relative;
+
+        .section-secondary-title {
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            background-color: config.$main-back-color;
+            padding-right: 5px;
+        }
+
+        p {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: config.$dark-color-op03;
+        }
+
+        .ingredients-list {
+            color: config.$text-bright-color;
+
+
+
+            li {
+                display: flex;
+                align-items: center;
+                background-color: config.$dark-color;
+                padding: 10px 5px 10px 10px;
+                border-radius: 25px;
+                gap: 10px;
+
+                button {
+                    width: 20px;
+                    height: 20px;
+                    background-color: transparent;
+                    border: none;
+                    position: relative;
+
+                    &::after {
+                        content: "";
+                        width: 15px;
+                        height: 2px;
+                        background-color: config.$text-bright-color;
+                        position: absolute;
+                        left: 50%;
+                        top: 50%;
+                        transform: translate(-50%, -50%) rotate(-45deg);
+                        cursor: pointer;
+
+                    }
+
+                    &::before {
+                        content: "";
+                        width: 15px;
+                        height: 2px;
+                        background-color: config.$text-bright-color;
+                        position: absolute;
+                        left: 50%;
+                        top: 50%;
+                        transform: translate(-50%, -50%) rotate(45deg);
+                        cursor: pointer;
+                    }
+                }
+
+
+            }
+        }
+    }
+}

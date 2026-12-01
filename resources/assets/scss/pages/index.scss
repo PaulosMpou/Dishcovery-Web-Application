@@ -1,0 +1,157 @@
+@use '../__config' as config;
+
+.landing-hero {
+    height: 100vh;
+    max-width: none;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 0;
+
+    .hero-content {
+        transform: translateY(-60px);
+    }
+
+
+}
+
+
+
+
+.explore-section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    z-index: 1;
+    position: relative;
+    background-color: config.$text-bright-color;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 -12px 35px rgba(0, 0, 0, 0.15);
+    overflow-x: hidden;
+
+    .explore-intro-text {
+        margin-bottom: 60px;
+    }
+
+    .gsap-wrapper {
+        gap: 50px;
+    }
+
+
+    .card-wrapper {
+
+        .card {
+            background-color: inherit;
+            border: 2px solid config.$light-border-color;
+            border-radius: 8px;
+            padding: 15px 25px;
+            min-height: 400px;
+            overflow: hidden;
+        }
+
+        .card-count {
+            font-size: 22px;
+            color: config.$gray-text;
+            margin-bottom: 15px;
+
+            b {
+                color: #171717;
+            }
+
+            &::after {
+                content: "";
+                border-top: 3px solid #C68A57;
+                display: block;
+                width: 48px;
+                margin-top: 4px;
+
+            }
+        }
+
+        .card-title {
+            font-size: 34px;
+            margin-left: 10px;
+        }
+
+        .card-explanation {
+            color: config.$gray-text;
+            margin-left: 10px;
+            max-width: 70%;
+        }
+
+        .card-img-wrapper {
+            position: absolute;
+            right: -75px;
+            bottom: -80px;
+            z-index: -1;
+            width: 390px;
+        }
+
+
+
+    }
+
+}
+
+
+
+
+@media only screen and (max-width: 992px) {
+
+    .explore-section .card-wrapper .card-title {
+        font-size: 30px;
+    }
+}
+
+
+@media only screen and (max-width: 768px) {
+
+    .landing-hero {
+        height: 600px;
+
+    }
+
+    .explore-section {
+
+        .card-wrapper {
+
+            .card-img-wrapper {
+                width: 280px;
+                right: -40px;
+                bottom: -50px;
+            }
+
+            .card-title {
+                font-size: 24px;
+            }
+
+        }
+    }
+}
+
+
+@media only screen and (max-width: 576px) {
+
+    .explore-section .gsap-wrapper {
+        gap: 15px;
+    }
+
+    .explore-section .card-wrapper {
+
+        .card {
+            min-height: 300px;
+        }
+
+        .card-title {
+            font-size: 22px;
+        }
+
+        .card-explanation {
+            max-width: 95%;
+        }
+
+        .card-img-wrapper {
+            width: 190px;
+        }
+
+    }
+}

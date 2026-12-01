@@ -1,0 +1,217 @@
+@use '../__config' as config;
+
+$header-color: #F3EBDD;
+
+.header-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+    z-index: 6;
+    color: config.$text-bright-color;
+    padding: 0 15px;
+    transition: 0.5s ease-in-out;
+
+    &.adjusted {
+        background-color: $header-color;
+        color: config.$dark-color;
+        box-shadow: 0 2px 8px rgba(#456838, 0.15);
+
+
+    }
+
+    .header {
+        height: 90px;
+
+    }
+
+    .left-side {
+        gap: 10px;
+    }
+
+
+    .header-navigation ul {
+        gap: 15px;
+        font-size: 16px;
+
+    }
+
+    .mob-btn-wrapper {
+        cursor: pointer;
+        height: 20px;
+        width: 35px;
+        overflow: hidden;
+        position: relative;
+        z-index: 15;
+
+
+
+        &::before,
+        &::after {
+            display: block;
+            content: "";
+            width: 100%;
+            height: 1px;
+            position: absolute;
+            background-color: config.$text-bright-color;
+            transition: 0.5s ease-in-out;
+            color: inherit;
+        }
+
+        &::before{
+            top: 0;
+        }
+
+        &::after{
+            bottom:0;
+        }
+        // adjusted class for the burger button - on scroll changes
+        &.adjusted{
+            color: config.$dark-color;
+
+            &::after, &::before{
+                background-color: config.$dark-color;
+            }
+
+            .mob-btn{
+                background:config.$dark-color;
+            }
+        }
+
+        // clicked class for the burger button - on click changes
+        &.clicked{
+
+            &::before{
+                top: 50%;
+                transform: translateY(-50%);
+            }
+
+            &::after{
+                bottom: 50%;
+                transform: translateY(-50%);
+            }
+            .mob-btn{
+                opacity: 0;
+                transition: 0.2s ease-in-out;
+            }
+        }
+
+
+    }
+
+    .mob-btn {
+        height: 1px;
+        background-color: config.$text-bright-color;
+        transition: 0.7s ease-in-out;
+
+    }
+
+
+
+}
+
+
+.mobile-menu{
+    height: 100dvh;
+    z-index: 10;
+    background-color: config.$dark-color;
+    padding: 60px 25px 60px 25px;
+    transition: 0.5s ease-in-out;
+    transform: translateX(-100%);
+    overflow-y:  auto;
+    overflow-x: hidden;
+
+    .container{
+        min-height: 500px;
+    }
+
+    &.opened{
+        transform: translateX(0);
+
+        .mob-menu-title{
+            opacity: 1;
+
+        }
+
+        .mobile-menu-icon{
+            transform: translateY(0);
+            opacity: 0.6;
+        }
+    }
+
+    .x-menu-icon{
+        width: 35px;
+        height: 35px;
+        top: 25px;
+        right: 25px;
+        cursor: pointer;
+
+        &::before, &::after{
+            content: "";
+            width: 100%;
+            height: 2px;
+            background-color: config.$text-bright-color;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%) rotate(45deg);
+
+        }
+
+        &::after{
+            transform: translateY(-50%) rotate(-45deg);
+        }
+    }
+
+    .mob-menu-title{
+        font-size: 2.8rem;
+        color: config.$text-bright-color;
+        gap: 10px;
+        margin-bottom: 100px;
+        opacity: 0;
+        transition: 0.5s ease-in-out;
+        transition-delay: 0.4s;
+
+    }
+
+    nav{
+        font-size: 1.3rem;
+
+        ul{
+            gap: 15px;
+        }
+        a{
+            text-decoration: underline;
+            text-decoration-thickness: 3px;
+        }
+    }
+
+    .mobile-menu-icon{
+        position: absolute;
+        right: -60px;
+        bottom: -25px;
+        width: 380px;
+        height: auto;
+        color: config.$text-bright-color;
+        opacity: 0;
+        transition: 0.6s ease-in-out;
+        transform: translateY(200%);
+        transition-delay: 0.4s;
+        z-index: -1;
+    }
+
+
+}
+
+@media only screen and (max-width:768px) {
+
+    .header-wrapper {
+        .header-title {
+            font-size: 1.25rem;
+        }
+
+        .header-navigation ul a {
+            font-size: 14px;
+        }
+    }
+
+}
