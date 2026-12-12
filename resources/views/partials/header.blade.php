@@ -1,4 +1,4 @@
-<div class=" header-wrapper container-fluid">
+<div class=" header-wrapper container-fluid {{isset($staticHeader) ? $staticHeader : ''}}">
     <header class="header container">
         <div class="row h-100">
             <div class="left-side d-flex align-items-center  h-100 col-lg-6 col-4">

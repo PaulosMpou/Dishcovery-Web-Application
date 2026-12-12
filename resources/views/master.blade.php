@@ -8,7 +8,7 @@
     @vite(['resources/assets/scss/app.scss', 'resources/assets/js/app.js'])
     <title>@yield('page-title', 'Dishcovery')</title>
 </head>
-<body data-page= @yield('page')>
+<body class="{{isset($backgroundColor) ? $backgroundColor : ''}}" data-page= @yield('page')>
     @include('partials.header')
     <h1 class="visually-hidden">{{$pageHeadingName}}</h1>
     <main>

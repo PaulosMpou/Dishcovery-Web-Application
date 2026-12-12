@@ -12,6 +12,44 @@ $header-color: #F3EBDD;
     padding: 0 15px;
     transition: 0.5s ease-in-out;
 
+    &.static {
+        background-color: config.$text-bright-color;
+        color: config.$dark-color;
+
+        .header .header-navigation .navigation-list li {
+
+            .light-hover-effect {
+
+                &::before,
+                &::after {
+                    border-color: config.$dark-color;
+                }
+
+            }
+
+            .light-btn {
+                background-color: config.$dark-color;
+                color: config.$text-bright-color;
+                border-color: transparent;
+
+                &:hover {
+                    background-color: config.$main-back-color;
+                    border-color: config.$dark-color;
+                    color: config.$dark-color;
+                }
+            }
+        }
+
+        .mob-btn-wrapper{
+            &::before, &::after, .mob-btn{
+                background-color: config.$dark-color;
+            }
+
+
+        }
+
+    }
+
     &.adjusted {
         background-color: $header-color;
         color: config.$dark-color;
@@ -58,39 +96,42 @@ $header-color: #F3EBDD;
             color: inherit;
         }
 
-        &::before{
+        &::before {
             top: 0;
         }
 
-        &::after{
-            bottom:0;
+        &::after {
+            bottom: 0;
         }
+
         // adjusted class for the burger button - on scroll changes
-        &.adjusted{
+        &.adjusted {
             color: config.$dark-color;
 
-            &::after, &::before{
+            &::after,
+            &::before {
                 background-color: config.$dark-color;
             }
 
-            .mob-btn{
-                background:config.$dark-color;
+            .mob-btn {
+                background: config.$dark-color;
             }
         }
 
         // clicked class for the burger button - on click changes
-        &.clicked{
+        &.clicked {
 
-            &::before{
+            &::before {
                 top: 50%;
                 transform: translateY(-50%);
             }
 
-            &::after{
+            &::after {
                 bottom: 50%;
                 transform: translateY(-50%);
             }
-            .mob-btn{
+
+            .mob-btn {
                 opacity: 0;
                 transition: 0.2s ease-in-out;
             }
@@ -111,42 +152,43 @@ $header-color: #F3EBDD;
 }
 
 
-.mobile-menu{
+.mobile-menu {
     height: 100dvh;
     z-index: 10;
     background-color: config.$dark-color;
     padding: 60px 25px 60px 25px;
     transition: 0.5s ease-in-out;
     transform: translateX(-100%);
-    overflow-y:  auto;
+    overflow-y: auto;
     overflow-x: hidden;
 
-    .container{
+    .container {
         min-height: 500px;
     }
 
-    &.opened{
+    &.opened {
         transform: translateX(0);
 
-        .mob-menu-title{
+        .mob-menu-title {
             opacity: 1;
 
         }
 
-        .mobile-menu-icon{
+        .mobile-menu-icon {
             transform: translateY(0);
             opacity: 0.6;
         }
     }
 
-    .x-menu-icon{
+    .x-menu-icon {
         width: 35px;
         height: 35px;
         top: 25px;
         right: 25px;
         cursor: pointer;
 
-        &::before, &::after{
+        &::before,
+        &::after {
             content: "";
             width: 100%;
             height: 2px;
@@ -157,12 +199,12 @@ $header-color: #F3EBDD;
 
         }
 
-        &::after{
+        &::after {
             transform: translateY(-50%) rotate(-45deg);
         }
     }
 
-    .mob-menu-title{
+    .mob-menu-title {
         font-size: 2.8rem;
         color: config.$text-bright-color;
         gap: 10px;
@@ -173,19 +215,20 @@ $header-color: #F3EBDD;
 
     }
 
-    nav{
+    nav {
         font-size: 1.3rem;
 
-        ul{
+        ul {
             gap: 15px;
         }
-        a{
+
+        a {
             text-decoration: underline;
             text-decoration-thickness: 3px;
         }
     }
 
-    .mobile-menu-icon{
+    .mobile-menu-icon {
         position: absolute;
         right: -60px;
         bottom: -25px;

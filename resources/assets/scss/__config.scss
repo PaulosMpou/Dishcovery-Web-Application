@@ -1,10 +1,10 @@
 $main-back-color: #E4E7D5;
-$dark-color: #3F5942;
-$dark-color-op03: #3f5942b5;
+$dark-color: #525a28;
+$dark-color-op03: #525a28ab;
 $text-bright-color: #F3EBDD;
 $light-border-color: #C9C5BF;
 $gray-text: #666666;
-$third-color: #C17B58;
+$third-color: #e18253;
 
 
 
@@ -20,6 +20,45 @@ body {
     scroll-behavior: smooth;
 }
 
+::selection{
+    background-color: $third-color;
+    color: $text-bright-color;
+}
+
+.container {
+    max-width: 1400px;
+}
+
+.container-fluid {
+    --bs-gutter-x: 0;
+    padding: 0 25px;
+}
+
+img {
+    object-fit: cover;
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+}
+
+ul,
+ol {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+p {
+    font-size: 18px;
+    color: $dark-color;
+    margin-bottom: 10px;
+}
+
 h1,
 h2,
 h3,
@@ -27,6 +66,16 @@ h4,
 h5,
 h6 {
     margin-bottom: 0;
+}
+
+
+.olive-background{
+    background-color: $dark-color;
+}
+
+.header-gap{
+    // gap from the header for the first section to be visible due to the header's sticky position.
+    padding-top: 150px;
 }
 
 .section-title {
@@ -71,14 +120,15 @@ h6 {
     &.bright-wrap {
         margin-top: 30px;
 
+
         &::before,
         &::after {
-            background-color: $text-bright-color;
+            background-color: $third-color;;
         }
 
         .section-title {
             background-color: $dark-color;
-            color: $text-bright-color;
+            color: $third-color;
         }
     }
 }
@@ -88,27 +138,6 @@ h6 {
 }
 
 
-.container {
-    max-width: 1400px;
-}
-
-.container-fluid {
-    --bs-gutter-x: 0;
-    padding: 0 25px;
-}
-
-img {
-    object-fit: cover;
-    max-width: 100%;
-    width: 100%;
-    height: 100%;
-}
-
-p {
-    font-size: 18px;
-    color: $dark-color;
-    margin-bottom: 10px;
-}
 
 .light-text {
     color: $text-bright-color;
@@ -152,20 +181,6 @@ p {
     left: 0;
     object-position: center top;
     aspect-ratio: 16/9;
-}
-
-
-
-ul,
-ol {
-    padding: 0;
-    margin: 0;
-    list-style-type: none;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
 }
 
 .dark-text {

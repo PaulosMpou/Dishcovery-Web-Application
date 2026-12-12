@@ -51,9 +51,10 @@ $(function () {
             },
             success: function (response) {
 
-
                 $('.recipe-title').text(response.title);
                 $('.recipe-text').text(response.recipe);
+                $('.difficulty').text(response.difficulty);
+                $('.duration').text(response.duration);
 
 
                 $('.generated-recipe-wrapper').slideDown(400, function () {
@@ -78,7 +79,9 @@ $(function () {
             method: 'POST',
             data: {
                 title: $('.recipe-title').text(),
-                recipe_text: $('.recipe-text').text()
+                recipe_text: $('.recipe-text').text(),
+                duration: $('.duration').text(),
+                difficulty: $('.difficulty').text()
             },
             headers: {
                 'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')

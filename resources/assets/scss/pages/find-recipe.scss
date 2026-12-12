@@ -153,7 +153,7 @@
         margin-bottom: 15px;
     }
 
-    p {
+    .recipe-text {
         margin-bottom: 35px;
     }
 
@@ -164,6 +164,26 @@
 
         &:last-child {
             margin-left: 25px;
+        }
+    }
+
+    .extra-information{
+        gap: 25px;
+
+        & > *{
+            gap: 5px;
+            align-items: center;
+        }
+
+        span{
+            font-size: 15px;
+
+        }
+
+        .duration-icon, .difficulty-icon{
+            width: 20px;
+            height: 20px;
+            color: config.$third-color;
         }
     }
 

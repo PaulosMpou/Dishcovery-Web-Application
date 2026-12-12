@@ -22,15 +22,16 @@
             <h2 class="section-title">Build your Ingredients List</h2>
         </div>
 
-        <div class="row mx-0 d-flex flex-column flex-md-row align-items-center align-items-md-stretch justify-content-start justify-content-md-between gap-5 gap-md-0">
+        <div
+            class="row mx-0 d-flex flex-column flex-md-row align-items-center align-items-md-stretch justify-content-start justify-content-md-between gap-5 gap-md-0">
             <div class="col-11 col-sm-9 col-md-6 form-wrapper flex-no-wrap">
                 <form action="" class="ingredient-form d-flex flex-column">
                     <label for="ingredient" class="ingredient-label  bright">Enter a desired ingredient</label>
                     <input type="text" name="ingredient" class="ingredient bright" id="ingredient"
                         placeholder="e.g. spaghetti">
                     <div class="btn-wrap d-flex ms-auto mt-auto flex-wrap">
-                        <button class="btn add-btn d-none generate-recipe-btn" type="button">Generate</button>
                         <button type="submit" class="btn add-btn" type="submit">Add to the list</button>
+                        <button class="btn add-btn d-none generate-recipe-btn" type="button">Generate</button>
                     </div>
                 </form>
             </div>
@@ -46,7 +47,7 @@
 
     </section>
 
-    <div class="generated-recipe-wrapper container-fluid gap">
+    <section class="generated-recipe-wrapper container-fluid gap">
         <section class="generated-recipe container">
             <div class="title-wrap bright-wrap">
                 <h2 class="section-title">Your Generated Recipe</h2>
@@ -55,6 +56,13 @@
                 <article class="recipe">
                     <h3 class="recipe-title"></h3>
                     <p class="recipe-text bright"></p>
+                    <div class="extra-information d-flex">
+                        <div class="d-inline-flex">@include('icons.duration')<span
+                                class="bright duration mb-0"></span><span class="bright mb-0">mins.</span></div>
+                        <div class="d-inline-flex">@include('icons.difficulty')<span class="bright difficulty mb-0"></span>
+                        </div>
+                    </div>
+
                 </article>
                 <div class="recipe-actions d-flex align-items-center ms-auto">
                     <a href="" class="left-to-right-hover right-to-left-hover light-hover-effect save-btn">Save
@@ -65,7 +73,7 @@
             </div>
         </section>
 
-    </div>
+    </section>
 
     @include('partials/toast')
 
