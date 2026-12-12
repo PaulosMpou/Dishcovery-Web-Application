@@ -4,6 +4,7 @@ $dark-color-op03: #3f5942b5;
 $text-bright-color: #F3EBDD;
 $light-border-color: #C9C5BF;
 $gray-text: #666666;
+$third-color: #C17B58;
 
 
 
@@ -66,11 +67,24 @@ h6 {
         z-index: 1;
         padding: 0 10px;
     }
+
+    &.bright-wrap{
+        margin-top: 30px;
+        &::before,&::after{
+            background-color: $text-bright-color;
+        }
+
+        .section-title{
+            background-color: $dark-color;
+            color: $text-bright-color;
+        }
+    }
 }
 
 .bright {
     color: $text-bright-color;
 }
+
 
 .container {
     max-width: 1400px;

@@ -74,6 +74,10 @@
                 </div>
 
             </div>
+
+            <div class="row">
+                <a href="/find" class="btn ms-auto me-auto">Generate Recipe</a>
+            </div>
         </div>
 
 

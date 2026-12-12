@@ -59,7 +59,7 @@
 
             &::after {
                 content: "";
-                border-top: 3px solid #C68A57;
+                border-top: 3px solid config.$third-color;
                 display: block;
                 width: 48px;
                 margin-top: 4px;
@@ -88,6 +88,10 @@
 
 
 
+    }
+
+    .row:last-child{
+        margin-top: 20px;
     }
 
 }

@@ -42,15 +42,20 @@
 
         }
 
-        .add-btn {
-            background-color: inherit;
+        .btn-wrap {
+            gap: 15px;
 
-            &:hover {
-                color: config.$text-bright-color;
-                border-color: config.$text-bright-color;
+            button {
+                background-color: config.$dark-color-op03;
 
+                &:hover {
+                    color: config.$text-bright-color;
+                    border-color: config.$text-bright-color;
+
+                }
             }
         }
+
     }
 
     .added-ingredients {
@@ -99,7 +104,7 @@
                         content: "";
                         width: 15px;
                         height: 2px;
-                        background-color: config.$text-bright-color;
+                        background-color: config.$third-color;
                         position: absolute;
                         left: 50%;
                         top: 50%;
@@ -112,7 +117,7 @@
                         content: "";
                         width: 15px;
                         height: 2px;
-                        background-color: config.$text-bright-color;
+                        background-color: config.$third-color;
                         position: absolute;
                         left: 50%;
                         top: 50%;
@@ -125,4 +130,35 @@
             }
         }
     }
+}
+
+.generated-recipe-wrapper {
+    background-color: config.$dark-color;
+    border-radius: 24px 24px 0 0;
+    padding: 30px 0 50px 0;
+    display: none;
+}
+
+.generated-recipe {
+
+    .recipe-title {
+        font-size: 30px;
+        color: config.$text-bright-color;
+        margin-bottom: 15px;
+    }
+
+    p {
+        margin-bottom: 35px;
+    }
+
+    a {
+        &:first-child {
+            color: config.$text-bright-color;
+        }
+
+        &:last-child {
+            margin-left: 25px;
+        }
+    }
+
 }

@@ -28,7 +28,8 @@ $(function () {
 
 
 
-import('./partials/header')
+import('./partials/header');
+import('./partials/toast');
 const page = $('body').attr('data-page');
 
 if (page === 'index') {
