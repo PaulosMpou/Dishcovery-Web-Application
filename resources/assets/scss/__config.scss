@@ -38,7 +38,7 @@ h6 {
     color: $dark-color;
 }
 
-.section-secondary-title{
+.section-secondary-title {
     font-size: 25px;
 }
 
@@ -68,13 +68,15 @@ h6 {
         padding: 0 10px;
     }
 
-    &.bright-wrap{
+    &.bright-wrap {
         margin-top: 30px;
-        &::before,&::after{
+
+        &::before,
+        &::after {
             background-color: $text-bright-color;
         }
 
-        .section-title{
+        .section-title {
             background-color: $dark-color;
             color: $text-bright-color;
         }
@@ -88,7 +90,6 @@ h6 {
 
 .container {
     max-width: 1400px;
-    --bs-gutter-x: 0;
 }
 
 .container-fluid {
@@ -296,12 +297,21 @@ a {
         margin-top: 80px;
     }
 
+    .title-wrap {
+        margin-bottom: 50px;
+    }
+
 
 
 }
 
 
 @media only screen and (max-width: 768px) {
+
+    .container{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
 
     .hero-content {
         margin-top: 90px;
@@ -310,6 +320,10 @@ a {
     .btn {
         font-size: 14px;
         height: 35px;
+    }
+
+    .section-secondary-title {
+        font-size: 17px;
     }
 }
 
@@ -324,5 +338,9 @@ a {
 
     .gap {
         margin-top: 60px;
+    }
+
+    .title-wrap{
+        margin-bottom: 35px;
     }
 }

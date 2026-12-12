@@ -22,8 +22,8 @@
             <h2 class="section-title">Build your Ingredients List</h2>
         </div>
 
-        <div class="row d-flex">
-            <div class="col-6 form-wrapper flex-no-wrap">
+        <div class="row mx-0 d-flex flex-column flex-md-row align-items-center align-items-md-stretch justify-content-start justify-content-md-between gap-5 gap-md-0">
+            <div class="col-11 col-sm-9 col-md-6 form-wrapper flex-no-wrap">
                 <form action="" class="ingredient-form d-flex flex-column">
                     <label for="ingredient" class="ingredient-label  bright">Enter a desired ingredient</label>
                     <input type="text" name="ingredient" class="ingredient bright" id="ingredient"
@@ -34,10 +34,13 @@
                     </div>
                 </form>
             </div>
-            <div class="col-6 added-ingredients">
+            <div class="col-11 col-sm-9 col-md-6 added-ingredients">
                 <h3 class="dark-text section-secondary-title">Your ingredients:</h3>
                 <p class="no-ingredients">No Ingredients added yet</p>
-                <ul class="ingredients-list d-flex flex-wrap gap-2"></ul>
+                <div class="ingredients-wrapper">
+                    <ul class="ingredients-list d-flex flex-wrap gap-2"></ul>
+                </div>
+
             </div>
         </div>
 

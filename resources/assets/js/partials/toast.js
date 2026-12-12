@@ -1,6 +1,7 @@
 $(function () {
     $('.toast-x-icon').on('click', function () {
-        $('.toast-window-wrapper').fadeOut();
+        $('.toast-window-wrapper').stop(true).fadeOut();
+        $('.progress-bar').stop(true);
     })
 })
 

@@ -63,6 +63,12 @@
         border-radius: 15px;
         padding: 15px 25px;
         position: relative;
+        max-height: 250px;
+
+        .ingredients-wrapper{
+            overflow-y: scroll;
+            max-height: 100%;
+        }
 
         .section-secondary-title {
             position: absolute;
@@ -161,4 +167,53 @@
         }
     }
 
+}
+
+
+@media only screen and (max-width:992px) {
+    .generation-section {
+
+        .ingredient-form {
+
+            label {
+                font-size: 16px;
+            }
+
+            input[type='text'] {
+                width: 90%;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:768px) {
+    .generation-section {
+
+
+        .added-ingredients {
+            height: 250px;
+
+            .section-secondary-title{
+                top: -14px;
+            }
+        }
+    }
+
+    .generated-recipe{
+
+        .recipe-title{
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+
+    }
+}
+
+@media only screen and (max-width: 576px){
+    .generated-recipe{
+        .recipe-title{
+            font-size: 18px;
+        }
+    }
 }
