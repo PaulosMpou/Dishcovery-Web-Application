@@ -28,7 +28,7 @@
                     <label for="ingredient" class="ingredient-label  bright">Enter a desired ingredient</label>
                     <input type="text" name="ingredient" class="ingredient bright" id="ingredient"
                         placeholder="e.g. spaghetti">
-                    <div class="btn-wrap d-flex ms-auto mt-auto">
+                    <div class="btn-wrap d-flex ms-auto mt-auto flex-wrap">
                         <button class="btn add-btn d-none generate-recipe-btn" type="button">Generate</button>
                         <button type="submit" class="btn add-btn" type="submit">Add to the list</button>
                     </div>
