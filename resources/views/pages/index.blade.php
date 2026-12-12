@@ -2,8 +2,8 @@
 @section('page', 'index')
 @section('content')
     <section class="container-fluid landing-hero d-flex align-items-center overflow-hidden">
-        <img class="hero-img" src="./images/landing/landing-hero.png" alt="a bowl of spaghetti surrounded by the ingredients that were used"
-            data-aos="zoom-out">
+        <img class="hero-img" src="./images/landing/landing-hero.png"
+            alt="a bowl of spaghetti surrounded by the ingredients that were used" data-aos="zoom-out">
         <div class="overlay"></div>
 
         <div class="container hero-content z-2 position-relative">
@@ -25,7 +25,9 @@
     </section>
 
     <section class="explore-section container-fluid text-center" id="explore-section">
-        <div class="container">
+        <div class="container position-relative">
+            @include('icons.olive-leaf-right')
+            @include('icons.olive-leaf-left')
             <span class="tagline text-center w-100">HOW IT WORKS</span>
             <div class="title-field d-flex justify-content-center">
                 <h2 class="section-title d-inline-block " data-aos="zoom-in-right">Your Ingredients. </h2>

@@ -28,6 +28,17 @@
     box-shadow: 0 -12px 35px rgba(0, 0, 0, 0.15);
     overflow-x: hidden;
 
+    .leaf-icon-right {
+        top: 60px;
+        left: 60px;
+
+    }
+
+    .leaf-icon-left {
+        top: -45px;
+        right: 50px;
+    }
+
     .explore-intro-text {
         margin-bottom: 60px;
     }
@@ -40,7 +51,7 @@
     .card-wrapper {
 
         .card {
-            background-color: inherit;
+            background-color: config.$text-bright-color;
             border: 2px solid config.$light-border-color;
             border-radius: 8px;
             padding: 15px 25px;
@@ -90,7 +101,7 @@
 
     }
 
-    .row:last-child{
+    .row:last-child {
         margin-top: 20px;
     }
 
@@ -101,8 +112,16 @@
 
 @media only screen and (max-width: 992px) {
 
-    .explore-section .card-wrapper .card-title {
-        font-size: 30px;
+    .explore-section {
+
+        .leaf-icon-left {
+            right: 0;
+        }
+
+        .card-wrapper .card-title {
+            font-size: 30px;
+        }
+
     }
 }
 
@@ -115,6 +134,10 @@
     }
 
     .explore-section {
+
+        .leaf-icon-left {
+            right: -50px;
+        }
 
         .card-wrapper {
 
@@ -135,8 +158,19 @@
 
 @media only screen and (max-width: 576px) {
 
-    .explore-section .gsap-wrapper {
-        gap: 15px;
+    .explore-section {
+        .gsap-wrapper {
+            gap: 15px;
+        }
+
+        .leaf-icon-left{
+            right: -75px;
+        }
+
+        .leaf-icon-right {
+            left: -20px;
+        }
+
     }
 
     .explore-section .card-wrapper {

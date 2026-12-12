@@ -5,6 +5,7 @@ $text-bright-color: #F3EBDD;
 $light-border-color: #C9C5BF;
 $gray-text: #666666;
 $third-color: #e18253;
+$bright-olive: #A3A16B;
 
 
 
@@ -20,7 +21,7 @@ body {
     scroll-behavior: smooth;
 }
 
-::selection{
+::selection {
     background-color: $third-color;
     color: $text-bright-color;
 }
@@ -69,11 +70,11 @@ h6 {
 }
 
 
-.olive-background{
+.olive-background {
     background-color: $dark-color;
 }
 
-.header-gap{
+.header-gap {
     // gap from the header for the first section to be visible due to the header's sticky position.
     padding-top: 150px;
 }
@@ -123,7 +124,8 @@ h6 {
 
         &::before,
         &::after {
-            background-color: $third-color;;
+            background-color: $third-color;
+            ;
         }
 
         .section-title {
@@ -284,6 +286,13 @@ h6 {
     margin-top: 120px;
 }
 
+.leaf-icon {
+    color: $bright-olive;
+    position: absolute;
+    width: 250px;
+    height: auto;
+}
+
 
 @media only screen and (max-width: 992px) {
 
@@ -316,6 +325,10 @@ h6 {
         margin-bottom: 50px;
     }
 
+    .leaf-icon{
+        width: 160px;
+    }
+
 
 
 }
@@ -323,7 +336,7 @@ h6 {
 
 @media only screen and (max-width: 768px) {
 
-    .container{
+    .container {
         padding-left: 20px;
         padding-right: 20px;
     }
@@ -355,7 +368,7 @@ h6 {
         margin-top: 60px;
     }
 
-    .title-wrap{
+    .title-wrap {
         margin-bottom: 35px;
     }
 }
