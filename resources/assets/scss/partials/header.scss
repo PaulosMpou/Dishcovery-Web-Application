@@ -33,7 +33,7 @@ $header-color: #F3EBDD;
                 border-color: transparent;
 
                 &:hover {
-                    background-color: config.$main-back-color;
+                    background-color: config.$text-bright-color;
                     border-color: config.$dark-color;
                     color: config.$dark-color;
                 }
@@ -174,10 +174,6 @@ $header-color: #F3EBDD;
 
         }
 
-        .mobile-menu-icon {
-            transform: translateY(0);
-            opacity: 0.6;
-        }
     }
 
     .x-menu-icon {
@@ -205,7 +201,7 @@ $header-color: #F3EBDD;
     }
 
     .mob-menu-title {
-        font-size: 2.8rem;
+        font-size: 32px;
         color: config.$text-bright-color;
         gap: 10px;
         margin-bottom: 100px;
@@ -216,7 +212,7 @@ $header-color: #F3EBDD;
     }
 
     nav {
-        font-size: 1.3rem;
+        font-size: 18px;
 
         ul {
             gap: 15px;
@@ -224,21 +220,18 @@ $header-color: #F3EBDD;
 
         a {
             text-decoration: underline;
-            text-decoration-thickness: 3px;
+            text-decoration-thickness: 1px;
         }
     }
 
     .mobile-menu-icon {
         position: absolute;
-        right: -60px;
-        bottom: -25px;
-        width: 380px;
+        left: -20px;
+        bottom: 20px;
+        width: 280px;
         height: auto;
         color: config.$text-bright-color;
-        opacity: 0;
-        transition: 0.6s ease-in-out;
-        transform: translateY(200%);
-        transition-delay: 0.4s;
+        opacity: 0.8;
         z-index: -1;
     }
 

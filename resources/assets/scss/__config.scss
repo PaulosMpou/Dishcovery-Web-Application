@@ -1,11 +1,11 @@
-$main-back-color: #E4E7D5;
+$main-back-color: #E6E8DC;
 $dark-color: #525a28;
 $dark-color-op03: #525a28ab;
 $text-bright-color: #F3EBDD;
 $light-border-color: #C9C5BF;
 $gray-text: #666666;
 $third-color: #e18253;
-$bright-olive: #A3A16B;
+$bright-olive: #c4c285;
 
 
 
@@ -19,6 +19,8 @@ body {
     background-color: $main-back-color;
     overflow-x: hidden;
     scroll-behavior: smooth;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
 }
 
 ::selection {
@@ -67,6 +69,8 @@ h4,
 h5,
 h6 {
     margin-bottom: 0;
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 400;
 }
 
 
@@ -81,7 +85,7 @@ h6 {
 
 .section-title {
     font-size: 40px;
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1;
     letter-spacing: -0.02em;
     margin-bottom: 15px;
@@ -212,6 +216,7 @@ h6 {
     align-items: center;
     padding: 0 10px;
     border-radius: 5px;
+    font-weight: 500;
     transition: 300ms cubic-bezier(0.215, 0.610, 0.355, 1);
 
     &:hover {
@@ -291,6 +296,7 @@ h6 {
     position: absolute;
     width: 250px;
     height: auto;
+    z-index: -1;
 }
 
 
@@ -325,7 +331,7 @@ h6 {
         margin-bottom: 50px;
     }
 
-    .leaf-icon{
+    .leaf-icon {
         width: 160px;
     }
 
@@ -357,7 +363,7 @@ h6 {
 
 @media only screen and (max-width: 576px) {
     .section-title {
-        font-size: 25px;
+        font-size: 22px;
     }
 
     p {

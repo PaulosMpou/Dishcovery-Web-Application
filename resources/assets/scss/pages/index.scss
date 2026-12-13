@@ -43,6 +43,10 @@
         margin-bottom: 60px;
     }
 
+    .title-field{
+        gap: 5px;
+    }
+
     .gsap-wrapper {
         gap: 50px;
     }
@@ -56,6 +60,7 @@
             border-radius: 8px;
             padding: 15px 25px;
             min-height: 400px;
+            height: 100%;
             overflow: hidden;
         }
 
@@ -65,7 +70,7 @@
             margin-bottom: 15px;
 
             b {
-                color: #171717;
+                color: config.$dark-color;
             }
 
             &::after {
@@ -87,13 +92,13 @@
             color: config.$gray-text;
             margin-left: 10px;
             max-width: 70%;
+            z-index: 1;
         }
 
         .card-img-wrapper {
             position: absolute;
             right: -75px;
             bottom: -80px;
-            z-index: -1;
             width: 390px;
         }
 

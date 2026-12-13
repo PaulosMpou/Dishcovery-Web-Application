@@ -30,10 +30,10 @@
             @include('icons.olive-leaf-left')
             <span class="tagline text-center w-100">HOW IT WORKS</span>
             <div class="title-field d-flex justify-content-center">
-                <h2 class="section-title d-inline-block " data-aos="zoom-in-right">Your Ingredients. </h2>
-                <h2 class="section-title d-inline-block" data-aos="zoom-in-left"> Our Suggestions</h2>
+                <h2 class="section-title d-inline-block" data-aos="zoom-in-right">Your Ingredients.</h2>
+                <h2 class="section-title d-inline-block" data-aos="zoom-in-left"> Our Suggestions.</h2>
             </div>
-            <p class="explore-intro-text">What you have today. What you'll crave tomorrow.</p>
+            <p class="explore-intro-text">What you have today could be what you crave tomorrow.</p>
 
             <div class="row overflow-hidden">
                 <div class="gsap-wrapper d-flex flex-nowrap">

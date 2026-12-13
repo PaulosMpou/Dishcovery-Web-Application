@@ -35,9 +35,9 @@
         <div class="row d-flex justify-content-end">
             <nav class="w-auto">
                 <ul class="d-flex flex-column">
-                    <li><a href="/saved" class="bright">Saved
-                            Recipes</a></li>
                     <li><a href="/find" class="bright">Generate Recipe</a></li>
+                    <li><a href="/saved" class="bright">Saved Recipes</a></li>
+
                 </ul>
             </nav>
         </div>
