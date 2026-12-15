@@ -1,0 +1,102 @@
+@use '../__config' as config;
+
+.article-wrapper {
+    transition: 0.5s ease-in-out;
+
+    &::after {
+        content: '';
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: config.$main-back-color;
+        mask-size: contain;
+        mask-repeat: no-repeat;
+        mask-position: center;
+        pointer-events: none;
+    }
+
+
+    &:nth-child(odd)::after {
+        mask-image: url('../../svgs/saved/plate.svg');
+        left: calc(100% + 50px);
+    }
+
+    &:nth-child(even)::after {
+        mask-image: url('../../svgs/saved/pot.svg');
+        right: calc(100% + 50px);
+
+    }
+
+
+    &:nth-of-type(odd) {
+        background-color: config.$recipe-odd;
+        padding: 0 0 0 30px;
+        border-radius: 25px 50px 50px 25px;
+    }
+
+    &:nth-of-type(even) {
+        background-color: config.$recipe-even;
+        margin-left: auto;
+        padding: 0 30px 0 0;
+        border-radius: 50px 25px 25px 50px;
+
+
+    }
+
+    article {
+        position: relative;
+        background-color: config.$text-bright-color;
+        border-radius: 50px;
+        padding: 25px 30px;
+        transition: 0.5s ease-in-out;
+
+        p {
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 3;
+            overflow: hidden;
+            max-width: 70%;
+            margin-bottom: 30px;
+        }
+
+        .extra-information {
+
+            &>*,
+            span {
+                color: config.$dark-color;
+            }
+
+            .separator {
+                border-color: config.$dark-color;
+            }
+
+        }
+
+    }
+
+
+    &:nth-child(odd):hover {
+        padding-left: 0;
+
+        article {
+
+            border-top-left-radius: 25px;
+            border-bottom-left-radius: 25px;
+        }
+
+    }
+
+    &:nth-child(even):hover {
+        padding-right: 0;
+
+        article {
+
+            border-top-right-radius: 25px;
+            border-bottom-right-radius: 25px;
+        }
+
+    }
+
+}

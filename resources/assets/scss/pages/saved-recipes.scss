@@ -1,0 +1,14 @@
+@use '../__config' as config;
+@use '../partials/recipe-article.scss';
+
+.articles-section-wrapper {
+
+    .title-wrap .section-title {
+        color: config.$text-bright-color;
+    }
+}
+
+.articles-section .row {
+    gap: 25px;
+
+}

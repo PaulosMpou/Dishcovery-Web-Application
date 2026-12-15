@@ -12,9 +12,7 @@ Route::get('/find', function(){
 });
 
 
-Route::get('/saved', function(){
-    return view('pages/saved-recipes');
-});
+Route::get('/saved', [RecipeController::class, 'fetchRecipes']);
 
 Route::post('/generate-recipe', [RecipeController::class, 'generate']);
 

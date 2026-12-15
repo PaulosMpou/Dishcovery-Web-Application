@@ -7,11 +7,9 @@
         </div>
         <div class="articles-section container">
             <div class="row d-flex flex-column">
-                <div class="article-wrapper">
-                    <article class="article">
-
-                    </article>
-                </div>
+                @foreach($recipes as $recipe)
+                    @include('partials.recipe-article')
+                @endforeach
             </div>
         </div>
     </section>

@@ -77,4 +77,18 @@ Foods, ingredients, liquids used for cooking and seasoning ingredients are allow
 
         return response()->json(['success' => true], 500);
     }
+
+    public function fetchRecipes(Request $request)
+    {
+
+        try {
+            $recipesFetched = DB::table('recipes')->select('*')->get();
+            return view('pages/saved-recipes', [
+                'recipes' => $recipesFetched
+            ]);
+        } catch (\Exception $e) {
+            report($e);
+            abort(500);
+        }
+    }
 }

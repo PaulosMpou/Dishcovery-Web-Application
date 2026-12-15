@@ -6,6 +6,8 @@ $light-border-color: #C9C5BF;
 $gray-text: #666666;
 $third-color: #e18253;
 $bright-olive: #c4c285;
+$recipe-odd: #C4AA78;
+$recipe-even:#A4AE7D;
 
 
 
@@ -298,6 +300,32 @@ h6 {
     height: auto;
     z-index: -1;
 }
+
+    .extra-information{
+        gap: 25px;
+        display: flex;
+
+        .separator{
+            background-color: $text-bright-color;
+            border: 1px solid $third-color;
+            border-radius: 2px;
+        }
+
+        & > *{
+            gap: 5px;
+            align-items: center;
+        }
+
+        span{
+            font-size: 15px;
+
+        }
+
+        .duration-icon, .difficulty-icon{
+            width: 20px;
+            height: 20px;
+        }
+    }
 
 
 @media only screen and (max-width: 992px) {

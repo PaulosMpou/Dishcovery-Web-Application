@@ -39,3 +39,7 @@ if (page === 'index') {
 if (page === 'find') {
     import('./pages/find.js');
 }
+
+if(page === 'saved'){
+    import('./pages/saved.js');
+}
