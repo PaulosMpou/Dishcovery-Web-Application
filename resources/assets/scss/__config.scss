@@ -7,7 +7,7 @@ $gray-text: #666666;
 $third-color: #e18253;
 $bright-olive: #c4c285;
 $recipe-odd: #C4AA78;
-$recipe-even:#A4AE7D;
+$recipe-even: #A4AE7D;
 
 
 
@@ -122,6 +122,7 @@ h6 {
         background-color: $main-back-color;
         z-index: 1;
         padding: 0 10px;
+        margin-bottom: 0;
     }
 
     &.bright-wrap {
@@ -136,7 +137,7 @@ h6 {
 
         .section-title {
             background-color: $dark-color;
-            color: $third-color;
+            color: $text-bright-color;
         }
     }
 }
@@ -239,6 +240,16 @@ h6 {
     }
 }
 
+.third-color-btn {
+    background-color: $third-color;
+
+    &:hover {
+        background-color: $text-bright-color;
+        color: $third-color;
+        border-color: $third-color;
+    }
+}
+
 
 .left-to-right-hover {
     position: relative;
@@ -301,31 +312,32 @@ h6 {
     z-index: -1;
 }
 
-    .extra-information{
-        gap: 25px;
-        display: flex;
+.extra-information {
+    gap: 25px;
+    display: flex;
 
-        .separator{
-            background-color: $text-bright-color;
-            border: 1px solid $third-color;
-            border-radius: 2px;
-        }
-
-        & > *{
-            gap: 5px;
-            align-items: center;
-        }
-
-        span{
-            font-size: 15px;
-
-        }
-
-        .duration-icon, .difficulty-icon{
-            width: 20px;
-            height: 20px;
-        }
+    .separator {
+        background-color: $text-bright-color;
+        border: 1px solid $third-color;
+        border-radius: 2px;
     }
+
+    &>* {
+        gap: 5px;
+        align-items: center;
+    }
+
+    span {
+        font-size: 15px;
+
+    }
+
+    .duration-icon,
+    .difficulty-icon {
+        width: 20px;
+        height: 20px;
+    }
+}
 
 
 @media only screen and (max-width: 992px) {
@@ -340,6 +352,10 @@ h6 {
     .section-title {
         font-size: 32px;
         margin-bottom: 10px;
+    }
+
+    .section-secondary-title {
+        font-size: 20px;
     }
 
     p {
@@ -362,6 +378,8 @@ h6 {
     .leaf-icon {
         width: 160px;
     }
+
+
 
 
 
@@ -394,6 +412,10 @@ h6 {
         font-size: 22px;
     }
 
+    .section-secondary-title {
+        font-size: 15px;
+    }
+
     p {
         font-size: 13px;
     }
@@ -402,7 +424,28 @@ h6 {
         margin-top: 60px;
     }
 
+
+.header-gap {
+    padding-top: 100px;
+}
+
     .title-wrap {
         margin-bottom: 35px;
+
+
+    }
+
+    .extra-information {
+        gap: 18px;
+
+        span {
+            font-size: 12px;
+        }
+
+        .duration-icon,
+        .difficulty-icon {
+            width: 15px;
+            height: 15px;
+        }
     }
 }

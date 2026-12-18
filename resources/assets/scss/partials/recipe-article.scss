@@ -1,7 +1,10 @@
 @use '../__config' as config;
 
+
+
 .article-wrapper {
     transition: 0.5s ease-in-out;
+
 
     &::after {
         content: '';
@@ -51,6 +54,7 @@
         border-radius: 50px;
         padding: 25px 30px;
         transition: 0.5s ease-in-out;
+        overflow: hidden;
 
         p {
             display: -webkit-box;
@@ -72,6 +76,43 @@
                 border-color: config.$dark-color;
             }
 
+        }
+
+        .delete-wrapper {
+            position: absolute;
+            display: none;
+            right: 0;
+            bottom: 0;
+            width: 50px;
+            height: 50px;
+            background-color: transparent;
+            border: solid config.$dark-color;
+            border-width: 1px 0 0 1px;
+            border-top-left-radius: 25px;
+            transition: 0.5s ease-in-out;
+            z-index: 2;
+            padding-right: 5px;
+            padding-bottom: 5px;
+
+
+            &.visible {
+                display: inline-block;
+
+                &:hover {
+                    background-color: config.$third-color;
+
+                    .delete-icon {
+                        color: config.$text-bright-color;
+                    }
+                }
+            }
+
+
+            .delete-icon {
+                color: config.$dark-color;
+                width: 25px;
+                height: 25px;
+            }
         }
 
     }
@@ -97,6 +138,85 @@
             border-bottom-right-radius: 25px;
         }
 
+
     }
 
 }
+
+
+@media only screen and (max-width: 992px) {
+    .article-wrapper {
+
+        &::after{
+            width: 120px;
+            height: 120px;
+        }
+
+        &:nth-child(odd)::after {
+            left: 100%;
+        }
+
+        &:nth-child(even)::after {
+            right: 100%;
+
+        }
+    }
+}
+
+
+@media only screen and (max-width: 768px){
+    .article-wrapper{
+
+        &::after{
+            z-index: -1;
+        }
+
+        &:nth-child(odd)::after{
+            top: 20px;
+            left: calc(100% - 80px);
+
+        }
+
+         &:nth-child(even)::after{
+            top: 20px;
+            left: -50px;
+
+        }
+
+        article{
+
+            p{
+                max-width: 80%;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 576px){
+       .article-wrapper{
+
+        &::after{
+            width: 80px;
+        }
+        &:nth-child(odd)::after{
+            top: 5px;
+
+        }
+
+         &:nth-child(even)::after{
+            top: 0;
+            left: -10px;
+
+        }
+
+                article{
+
+            p{
+                max-width: 90%;
+            }
+        }
+    }
+}
+
+
+

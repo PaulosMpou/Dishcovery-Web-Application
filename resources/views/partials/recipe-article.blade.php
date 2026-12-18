@@ -1,4 +1,4 @@
-<div class="article-wrapper col-10 position-relative">
+<div class="article-wrapper col-lg-9 col-sm-10 col-12 position-relative" data-id="{{$recipe->id}}">
     <article class="article">
         <h3 class="recipe-article-title section-title section-secondary-title">
             <a href="/recipe/{{$recipe->id}}" class="stretched-link">{{$recipe->title}}</a>
@@ -15,5 +15,7 @@
             <div class="d-inline-flex">@include('icons.difficulty')<span class="bright difficulty mb-0">{{$recipe->difficulty}}</span>
             </div>
         </div>
+
+        <button class="delete-wrapper"> @include('icons.delete')</button>
     </article>
 </div>

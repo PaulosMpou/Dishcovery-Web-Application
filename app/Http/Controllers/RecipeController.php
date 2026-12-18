@@ -91,4 +91,14 @@ Foods, ingredients, liquids used for cooking and seasoning ingredients are allow
             abort(500);
         }
     }
+
+    public function delete($id){
+        $deleted = DB::table('recipes')->where('id', $id)->delete();
+        if($deleted){
+            return response()->json(['success' => true], 200);
+        }
+
+        return response()->json(['success' => false, 404]);
+    }
 }
+
