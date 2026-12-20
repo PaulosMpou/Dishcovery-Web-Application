@@ -2,9 +2,6 @@
 @use '../partials/recipe-article.scss';
 
 .articles-section-wrapper {
-
-
-
     margin-bottom: 60px;
 }
 
@@ -16,9 +13,11 @@
         justify-content: center;
         gap: 10px;
 
+
         .delete-icon {
             width: 20px;
             height: 20px;
+            color: config.$third-color;
         }
     }
 }

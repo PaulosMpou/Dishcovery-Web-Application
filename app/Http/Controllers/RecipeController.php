@@ -100,5 +100,17 @@ Foods, ingredients, liquids used for cooking and seasoning ingredients are allow
 
         return response()->json(['success' => false, 404]);
     }
+
+    public function view($id){
+        $recipe = DB::table('recipes')->where('id', $id)->first();
+
+        if(!$recipe){
+            abort(404);
+        }
+
+        return view('pages.recipe', [
+            'recipe' => $recipe
+        ]);
+    }
 }
 

@@ -6,7 +6,7 @@
 
         <p class="recipe-article-text">{{$recipe->recipe_text}}</p>
 
-        <div class="extra-information d-flex">
+        <div class="extra-information d-flex dark-icons">
             <div class="d-inline-flex">@include('icons.duration')<span class="bright duration mb-0"></span><span
                     class="bright mb-0">{{$recipe->duration}} mins.</span></div>
 

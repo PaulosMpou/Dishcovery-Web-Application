@@ -56,7 +56,7 @@
                 <article class="recipe">
                     <h3 class="recipe-title"></h3>
                     <p class="recipe-text bright"></p>
-                    <div class="extra-information">
+                    <div class="extra-information third-color-icons">
                         <div class="d-inline-flex">@include('icons.duration')<span
                                 class="bright duration mb-0"></span><span class="bright mb-0">mins.</span></div>
 

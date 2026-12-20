@@ -1,7 +1,9 @@
 @use 'bootstrap/scss/bootstrap.scss';
+@use './animations.scss';
 @use './__config';
 @use './partials/header.scss';
 @use './partials/toast.scss';
 @use './pages/index.scss';
 @use './pages/find-recipe.scss';
 @use './pages/saved-recipes.scss';
+@use './pages/recipe.scss';

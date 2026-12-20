@@ -8,7 +8,7 @@
         </div>
         <div
             class="actions-wrapper d-flex justify-content-sm-start justify-content-center container gap-3 {{ $recipes->isEmpty() ? 'd-none' : '' }}">
-            <a href="" class="delete-recipe-btn third-color-btn btn"> @include('icons.delete') Delete</a>
+            <a href="" class="delete-recipe-btn light-btn btn"> @include('icons.delete') Delete</a>
             <a href="/find" class="btn light-btn">Generate Recipe</a>
         </div>
         <div class="articles-section container">

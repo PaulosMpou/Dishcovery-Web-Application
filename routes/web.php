@@ -19,3 +19,5 @@ Route::post('/generate-recipe', [RecipeController::class, 'generate']);
 Route::post('/save-recipe', [RecipeController::class, 'save']);
 
 Route::delete('/delete-recipe/{id}', [RecipeController::class, 'delete']);
+
+Route::get('/recipe/{id}', [RecipeController::class, 'view']);
